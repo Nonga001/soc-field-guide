@@ -49,7 +49,7 @@ Before you write a query, ask five questions:
 
 ## Related
 
-- Article: [Zoom Out: What Three SOC Ride-Alongs Taught Me About Investigating Like an Analyst](I will insert the medium link here, hope i do not forget)
+- Article: [I Investigated Three Cyberattacks as a Beginner. Here's What I Learned](https://medium.com/@nongasheldon/i-investigated-three-cyberattacks-as-a-beginner-heres-what-i-learned-b5831bb5aa45)
 
 ## Notes
 
